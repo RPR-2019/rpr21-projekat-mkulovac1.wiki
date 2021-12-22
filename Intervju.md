@@ -19,3 +19,27 @@
 19. Da li želite firmi/korisniku omogućiti da može urediti svoj profil (npr. postaviti sliku profila, dati dodatne informacije o sebi)?
 20. Da li želite omogućiti da korisnik može na svom profilu ima svoj "CV".
 21. Da li želite da prilikom klikanja na neki posao automatski se otvori novi prozor koji će sadržavati sve detaljne informacije o tom poslu?
+
+Odgovori:
+
+1. Neka aplikacija ima jednu vrstu korisnika, ali neka postoji mogućnost prilikom registracije da se odabere da li se radi o pojedincu ili firmi i neka ta informacija bude vidljiva ostalim korisnicima.
+2. Potrebni su: naziv, email, lozinka, adresa (firme ili pojedinca), broj telefona i kratak opis djelatnosti koje se nude ili potražuju (opcionalno). Osim toga potrebno je označiti da li se radi o firmi ili pojedincu.
+3. Korisničko ime ne smije imati manje od 5 karaktera.
+4. Šifra treba imati minimalno 8 karaktera (jedno veliko slovo, jedan specijalan karakter i jedan broj).
+5. Ukoliko budete u mogućnosti (ostavljam vama na izbor) omogućite korisniku da prilikom zaboravljanja šifre dobije neku novu generičku šifru na svoj email. 
+6. Dovoljna je obična registracija.
+7. Prilikom unošenja podataka validaciju možete vršiti bojenjem polja nekim bojama kako bi dali signal da li je polje ispravno. Ako korisnik klikne na dugme da se registruje, a postoji neko polje koje nije ispravno, potrebno je ispisati određenu poruku kako bi korisnik znao šta da ispravi.
+8. Dovoljan je jedan tip registracije.
+9. Odgovor na ovo pitanje se nalazi u prethodnim odgovorima. 
+10. Da.
+11. Prilikom dodavanja usluge koju korisnik pruža ili potražuje neka bude potrebno unijeti grad za koji je vezana ta usluga i neka bude potrebno označiti kategoriju kojoj posao pripada.
+12. Da.
+13. Dovoljno je da se poslovi pretražuju po kategorijama. 
+14. Da.
+15. Dovoljno je da uz objavu stoji njen datum i informacija o tome da li je aktivna ili nije. 
+16. Filteri su super ideja, bilo bi dobro imati ih u aplikaciji.
+17. Potrebno je omogućiti ostavljanje ocjena od 1 do 5 i ostavljanje komentara za pružanje usluga.
+18. Neka postoji samo jedna vrsta ocjena od 1 do 5, kao što je navedeno u prethodnom odgovoru. Ta ocjena se odnosi i na kvalitet usluga i na firmu generalno. 
+19. Potrebno je imati opciju za dodavanje profilne slike.
+20. Ne. Postoji opcija ostavljanja opisa za svaki profil, pa tu pojedinac može dodati informacije koje bi inače dodao u CV.
+21. Da.
